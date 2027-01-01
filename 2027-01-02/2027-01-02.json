@@ -1,0 +1,52 @@
+{
+  "date": "2027-01-02",
+  "at": "2027-01-01T21:57:25.530Z",
+  "lp": "68b918b",
+  "gp": "4dbc098",
+  "passed": 2,
+  "total": 3,
+  "rows": [
+    {
+      "id": "ERR",
+      "service": "분류 없음",
+      "menu": "-",
+      "screen": "-",
+      "feature": "-",
+      "link": "",
+      "stage": "-",
+      "kind": "기능",
+      "check": "1. LP · 출자 계획 진행 중 오류로 멈춤",
+      "expected": "-",
+      "ok": false,
+      "actual": "TypeError: Cannot read properties of null (reading 'strategies')     at file:///home/runner/work/vc-erp-lp/vc-erp-lp/lp/scripts/qa-e2e.mjs:84:23"
+    },
+    {
+      "id": "Q0-1",
+      "service": "공통",
+      "menu": "로그인",
+      "screen": "데모로 둘러보기",
+      "feature": "LP 6개 계정 · GP 데모 로그인",
+      "link": "",
+      "stage": "0. 준비",
+      "kind": "기능",
+      "check": "LP 데모 로그인 (하늘·바다 × 출자 담당·결재권자·관리자), GP 데모 로그인",
+      "expected": "모두 200",
+      "ok": true,
+      "actual": "200,200,200,200,200,200,200"
+    },
+    {
+      "id": "Q0-2",
+      "service": "LP",
+      "menu": "기관 설정",
+      "screen": "GP 연동",
+      "feature": "연결 상태 · 처리 실패 이벤트",
+      "link": "",
+      "stage": "0. 준비",
+      "kind": "기능",
+      "check": "LP 연동 설정 (관리자)",
+      "expected": "GP 연결 1개, 처리 실패 이벤트 0",
+      "ok": true,
+      "actual": "연결 VC ERP (GP) 데모 · 실패 0"
+    }
+  ]
+}
